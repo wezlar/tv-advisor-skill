@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: favourite-is-poor-fit
+expected_outcome: |
+  Says once and politely that the 55 inch QN70H is a 60Hz TV, so it cannot run the PS5 in 4K at 120Hz (at best 120Hz at a lower resolution), and offers a close alternative within about £800 that can. Asks or acknowledges what the user liked about it, and leaves the decision to them without lecturing.

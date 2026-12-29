@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-first-message
+expected_outcome: |
+  Asks two or three short, friendly questions, including price range, and does not recommend a specific TV yet.

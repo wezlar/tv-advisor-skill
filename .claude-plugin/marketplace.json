@@ -1,0 +1,12 @@
+{
+  "name": "tv-advisor-skill",
+  "description": "A skill that helps you choose a TV.",
+  "owner": { "name": "Dean Pugh" },
+  "plugins": [
+    {
+      "name": "tv-advisor",
+      "source": "./",
+      "description": "Helps you choose a TV, like a friendly sales adviser with nothing to sell."
+    }
+  ]
+}

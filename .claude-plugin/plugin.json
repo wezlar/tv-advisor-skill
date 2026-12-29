@@ -1,0 +1,10 @@
+{
+  "name": "tv-advisor",
+  "version": "0.1.0",
+  "description": "Helps you choose a TV, like a friendly sales adviser with nothing to sell. Checks current UK models, prices and reviews.",
+  "author": { "name": "Dean Pugh", "url": "https://www.deanpugh.com" },
+  "homepage": "https://github.com/wezlar/tv-advisor-skill",
+  "repository": "https://github.com/wezlar/tv-advisor-skill",
+  "license": "MIT",
+  "keywords": ["tv", "shopping", "uk"]
+}
